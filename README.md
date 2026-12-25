@@ -45,7 +45,7 @@ A task manager app for adding, editing, and deleting daily tasks.
 ## Contact
 
 - **GitHub:** [@chisomobani26-source](https://github.com/chisomobani26-source)
-- **Email:** your-email@gmail.com
+- **Email:** christopherobani01@gmail.com
 
 ---
 
